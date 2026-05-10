@@ -1,0 +1,3 @@
+Hacer una API en Express para la gestión de tareas. Activar CORS. Usar rate limit. Usar token de autenticacion.
+  Generar token con un endpoint con usuaro y password. Configurar swagger Openapi para la api. Las tareas se deben
+  almacenar en MongoDB. Hacer seed de datos. Hacer el Testing de la API.  Hacer el Testing de la API.
